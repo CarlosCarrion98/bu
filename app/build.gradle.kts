@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.bu"
+    namespace = "com.ccm.bu"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.bu"
+        applicationId = "com.ccm.bu"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
